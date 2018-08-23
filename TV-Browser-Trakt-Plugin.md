@@ -1,4 +1,4 @@
-# TV-Browser Trakt Plugin
+# Description
 
 The purpose of the plugin is to integrate functions of Trakt.tv into TV-Browser.
 
