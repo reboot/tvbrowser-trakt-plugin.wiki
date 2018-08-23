@@ -2,11 +2,11 @@
 
 The purpose of the plugin is to integrate functions of Trakt.tv into TV-Browser.
 
-## Functions
+# Functions
 
 The only function the plugin currently provides is to set programs that you have already watched to the lowest importance.
 
-## Usage
+# Usage
 
 After installing the plugin, open the settings for it and login with your Trakt account. After that use the Synchronize menu item from the Trakt Tools menu. This will download the history of movies and episodes you have watched. Every time you click on the button afterwards the plugin will get the new items that have been added to the history since the last synchronization.
 
